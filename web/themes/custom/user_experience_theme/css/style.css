@@ -1,0 +1,14 @@
+/**
+ * @file
+ * Custom styles for Guestbook Theme.
+ */
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.guestbook-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
